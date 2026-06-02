@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Krmiva Pro Vaschov – Specializovaná prodejna krmiv a chovatelských potřeb v Radlíku. Krmiva pro psy, kočky, ptáky, hlodavce a hospodářská zvířata.">
+  <meta name="keywords" content="krmiva, psy, kočky, ptáci, hlodavci, hospodářská zvířata, prodejna Radlík, chovatelské potřeby">
+  <title>Krmiva Pro Vaschov – Prodejna krmiv Radlík</title>
+  <meta property="og:title" content="Krmiva Pro Vaschov">
+  <meta property="og:description" content="Největší výběr krmiv a chovatelských potřeb v Radlíku. Odborné poradenství zdarma.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+</head>
+<body>
+
+  <!-- ═══ ANNOUNCEMENT BAR ═══ -->
+  <div class="ann-bar">
+    <div class="container">
+      <div class="ann-items">
+        <div class="ann-item"><i class="fas fa-truck"></i> Doprava zdarma nad 1 500 Kč</div>
+        <div class="ann-item"><i class="fas fa-store"></i> Prodejna Radlík — Po–Pá 7–17 h, So 8–12 h</div>
+        <div class="ann-item"><i class="fas fa-phone"></i> +420 123 456 789</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header-inner">
+
+        <a href="/" class="logo">
+          <span class="logo-paw">🐾</span>
+          <span class="logo-words"><b>Krmiva</b><small>Pro Vaschov</small></span>
+        </a>
+
+        <div class="search-wrap">
+          <input type="text" class="search-input" id="searchInput" placeholder="Hledejte krmivo, značku nebo zvíře…" autocomplete="off">
+          <button class="search-submit" aria-label="Hledat"><i class="fas fa-search"></i></button>
+          <div class="search-results" id="searchResults"></div>
+        </div>
+
+        <div class="header-actions">
+          <a href="#" class="hbtn" title="Oblíbené"><i class="far fa-heart"></i><span>Oblíbené</span></a>
+          <button class="hbtn cart-toggle" id="cartToggle" title="Košík">
+            <i class="fas fa-shopping-bag"></i><span>Košík</span>
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+          <button class="burger" id="burger" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+      <div class="container">
+        <ul class="nav-list">
+
+          <li class="nav-item has-mega">
+            <a class="nav-link" href="#"><i class="fas fa-dog"></i> Psi <i class="fas fa-chevron-down"></i></a>
+            <div class="mega">
+              <div class="container">
+                <div class="mega-grid">
+                  <div class="mega-col">
+                    <h5>Krmiva</h5>
+                    <a href="#">Suché granule</a>
+                    <a href="#">Mokré krmivo</a>
+                    <a href="#">RAW krmivo</a>
+                    <a href="#">Dietetické</a>
+                    <a href="#">Štěňata</a>
+                    <a href="#">Senior</a>
+                  </div>
+                  <div class="mega-col">
+                    <h5>Pamlsky</h5>
+                    <a href="#">Žvýkadla</a>
+                    <a href="#">Tyčinky</a>
+                    <a href="#">Dentální</a>
+                    <a href="#">Maso a ryby</a>
+                  </div>
+                  <div class="mega-col">
+                    <h5>Doplňky</h5>
+                    <a href="#">Vitamíny</a>
+                    <a href="#">Klouby a pohyb</a>
+                    <a href="#">Srst a kůže</a>
+                    <a href="#">Trávení</a>
+                  </div>
+                  <div class="mega-promo">
+                    <span class="tag-new">NOVINKA</span>
+                    <strong>Brit Premium by Nature</strong>
+                    <p>Prémiové granule bez obilovin</p>
+                    <a href="#" class="btn btn-sm btn-white">Zobrazit →</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item has-mega">
+            <a class="nav-link" href="#"><i class="fas fa-cat"></i> Kočky <i class="fas fa-chevron-down"></i></a>
+            <div class="mega">
+              <div class="container">
+                <div class="mega-grid">
+                  <div class="mega-col">
+                    <h5>Krmiva</h5>
+                    <a href="#">Granule</a>
+                    <a href="#">Kapsičky</a>
+                    <a href="#">Konzervy</a>
+                    <a href="#">Koťata</a>
+                    <a href="#">Kastrované</a>
+                  </div>
+                  <div class="mega-col">
+                    <h5>Pamlsky</h5>
+                    <a href="#">Křupavé</a>
+                    <a href="#">Lízátka</a>
+                    <a href="#">Polévky</a>
+                  </div>
+                  <div class="mega-col">
+                    <h5>Doplňky</h5>
+                    <a href="#">Vitamíny</a>
+                    <a href="#">Trávení</a>
+                    <a href="#">Srst</a>
+                  </div>
+                  <div class="mega-promo">
+                    <span class="tag-sale">SLEVA 15%</span>
+                    <strong>Hill's Science Plan</strong>
+                    <p>Vědecká výživa pro zdravé kočky</p>
+                    <a href="#" class="btn btn-sm btn-white">Zobrazit →</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item has-drop">
+            <a class="nav-link" href="#"><i class="fas fa-feather-pointed"></i> Ptáci <i class="fas fa-chevron-down"></i></a>
+            <div class="drop">
+              <a href="#">Papoušci</a>
+              <a href="#">Zpěvní ptáci</a>
+              <a href="#">Holubi</a>
+              <a href="#">Drůbež</a>
+              <a href="#">Venkovní ptactvo</a>
+            </div>
+          </li>
+
+          <li class="nav-item has-drop">
+            <a class="nav-link" href="#"><i class="fas fa-carrot"></i> Hlodavci <i class="fas fa-chevron-down"></i></a>
+            <div class="drop">
+              <a href="#">Králíci</a>
+              <a href="#">Morčata</a>
+              <a href="#">Křečci</a>
+              <a href="#">Myši a potkani</a>
+            </div>
+          </li>
+
+          <li class="nav-item has-drop">
+            <a class="nav-link" href="#"><i class="fas fa-horse"></i> Hospodářská <i class="fas fa-chevron-down"></i></a>
+            <div class="drop">
+              <a href="#">Koně</a>
+              <a href="#">Skot</a>
+              <a href="#">Prasata</a>
+              <a href="#">Ovce a kozy</a>
+              <a href="#">Nosnice &amp; drůbež</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#"><i class="fas fa-fish"></i> Ryby</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link nav-sale" href="#"><i class="fas fa-percent"></i> Výprodej</a>
+          </li>
+
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ═══ CART SIDEBAR ═══ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-side" id="cartSide">
+    <div class="cart-head">
+      <h3><i class="fas fa-shopping-bag"></i> Váš košík</h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty-msg">
+        <div class="empty-icon">🛒</div>
+        <p>Košík je prázdný</p>
+        <a href="#products" class="btn btn-primary" id="cartShopBtn">Začít nakupovat</a>
+      </div>
+    </div>
+    <div class="cart-foot" id="cartFoot" style="display:none">
+      <div class="cart-total-row">
+        <span>Mezisoučet:</span>
+        <strong id="cartTotal">0 Kč</strong>
+      </div>
+      <p class="free-ship-note" id="freeShipNote"></p>
+      <button class="btn btn-primary btn-full">Pokračovat k pokladně <i class="fas fa-arrow-right"></i></button>
+      <button class="btn btn-outline btn-full cart-close">Pokračovat v nákupu</button>
+    </div>
+  </aside>
+
+  <!-- ═══ MAIN ═══ -->
+  <main>
+
+    <!-- HERO SLIDER -->
+    <section class="hero" id="hero">
+      <div class="hero-track" id="heroTrack">
+
+        <div class="hero-slide slide-green">
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-eyebrow">🐾 Specializovaná prodejna krmiv</span>
+              <h1>Nakrmte svého<br><em>mazlíčka</em><br>tím nejlepším</h1>
+              <p>Největší výběr krmiv a chovatelských potřeb v Radlíku. Odborné poradenství zdarma. Parkování před prodejnou.</p>
+              <div class="hero-btns">
+                <a href="#products" class="btn btn-amber btn-lg">
+                  <i class="fas fa-shopping-bag"></i> Nakupovat nyní
+                </a>
+                <a href="#categories" class="btn btn-ghost btn-lg">
+                  <i class="fas fa-th-large"></i> Kategorie
+                </a>
+              </div>
+              <div class="hero-stats">
+                <div class="hstat"><b>500+</b><span>produktů</span></div>
+                <div class="hstat-div"></div>
+                <div class="hstat"><b>15+</b><span>let zkušeností</span></div>
+                <div class="hstat-div"></div>
+                <div class="hstat"><b>★ 4.9</b><span>hodnocení</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-deco">
+            <div class="hero-circle c1"></div>
+            <div class="hero-circle c2"></div>
+            <div class="hero-pets">
+              <span class="fp fp1">🐕</span>
+              <span class="fp fp2">🐈</span>
+              <span class="fp fp3">🐇</span>
+              <span class="fp fp4">🦜</span>
+              <span class="fp fp5">🐟</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide slide-amber">
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-eyebrow">🔥 Letní akce</span>
+              <h1>Velká letní<br><em>sleva 20%</em><br>na krmiva</h1>
+              <p>Využijte letní akci na prémiová krmiva Brit, Hill's, Royal Canin a desítky dalších oblíbených značek.</p>
+              <div class="hero-btns">
+                <a href="#" class="btn btn-white btn-lg">
+                  <i class="fas fa-percent"></i> Zobrazit akční ceny
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="hero-deco">
+            <div class="hero-circle c1"></div>
+            <div class="hero-pets">
+              <span class="fp fp1">🐎</span>
+              <span class="fp fp2">🐄</span>
+              <span class="fp fp3">🐓</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide slide-blue">
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-eyebrow">📦 Doručení</span>
+              <h1>Doprava<br><em>ZDARMA</em><br>nad 1 500 Kč</h1>
+              <p>Objednejte online a doručíme rychle k vám domů. Nebo vyzvedněte na prodejně v Radlíku — zdarma.</p>
+              <div class="hero-btns">
+                <a href="#products" class="btn btn-amber btn-lg">
+                  <i class="fas fa-box"></i> Objednat online
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="hero-deco">
+            <div class="hero-circle c1"></div>
+            <div class="hero-pets">
+              <span class="fp fp1">📦</span>
+              <span class="fp fp2">🚚</span>
+              <span class="fp fp3">🏠</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="hero-arrow prev" id="heroPrev"><i class="fas fa-chevron-left"></i></button>
+      <button class="hero-arrow next" id="heroNext"><i class="fas fa-chevron-right"></i></button>
+      <div class="hero-dots" id="heroDots">
+        <button class="hdot active" data-i="0"></button>
+        <button class="hdot" data-i="1"></button>
+        <button class="hdot" data-i="2"></button>
+      </div>
+    </section>
+
+    <!-- FEATURES BAR -->
+    <section class="feat-bar">
+      <div class="container">
+        <div class="feat-grid">
+          <div class="feat-item">
+            <span class="feat-ico">🚚</span>
+            <div><b>Doprava zdarma</b><small>nad 1 500 Kč</small></div>
+          </div>
+          <div class="feat-item">
+            <span class="feat-ico">🏪</span>
+            <div><b>Kamenná prodejna</b><small>Radlík, Po–So</small></div>
+          </div>
+          <div class="feat-item">
+            <span class="feat-ico">💬</span>
+            <div><b>Odborné poradenství</b><small>Zdarma</small></div>
+          </div>
+          <div class="feat-item">
+            <span class="feat-ico">🔒</span>
+            <div><b>Bezpečná platba</b><small>Karta, hotovost, převod</small></div>
+          </div>
+          <div class="feat-item">
+            <span class="feat-ico">↩️</span>
+            <div><b>Vrácení do 30 dnů</b><small>Bez komplikací</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section categories" id="categories">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Vyberte svého mazlíčka</span>
+          <h2>Krmiva <span class="hl">pro každé zvíře</span></h2>
+          <p>Specializovaný sortiment pro domácí mazlíčky i hospodářská zvířata</p>
+        </div>
+        <div class="cat-grid">
+          <a href="#" class="cat-card cat-dog reveal">
+            <div class="cat-ico">🐕</div>
+            <div class="cat-info"><h3>Psi</h3><p>Granule, konzervy, pamlsky</p><span>180+ produktů</span></div>
+            <i class="fas fa-arrow-right cat-arr"></i>
+          </a>
+          <a href="#" class="cat-card cat-cat reveal">
+            <div class="cat-ico">🐈</div>
+            <div class="cat-info"><h3>Kočky</h3><p>Granule, kapsičky, delikatesy</p><span>150+ produktů</span></div>
+            <i class="fas fa-arrow-right cat-arr"></i>
+          </a>
+          <a href="#" class="cat-card cat-bird reveal">
+            <div class="cat-ico">🦜</div>
+            <div class="cat-info"><h3>Ptáci</h3><p>Semena, granule, lahůdky</p><span>80+ produktů</span></div>
+            <i class="fas fa-arrow-right cat-arr"></i>
+          </a>
+          <a href="#" class="cat-card cat-rabbit reveal">
+            <div class="cat-ico">🐇</div>
+            <div class="cat-info"><h3>Hlodavci</h3><p>Granule, seno, pochoutky</p><span>60+ produktů</span></div>
+            <i class="fas fa-arrow-right cat-arr"></i>
+          </a>
+          <a href="#" class="cat-card cat-farm reveal">
+            <div class="cat-ico">🐄</div>
+            <div class="cat-info"><h3>Hospodářská zvířata</h3><p>Koně, skot, prasata, drůbež</p><span>120+ produktů</span></div>
+            <i class="fas fa-arrow-right cat-arr"></i>
+          </a>
+          <a href="#" class="cat-card cat-fish reveal">
+            <div class="cat-ico">🐟</div>
+            <div class="cat-info"><h3>Ryby</h3><p>Vločky, granule, živé krmení</p><span>40+ produktů</span></div>
+            <i class="fas fa-arrow-right cat-arr"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Naše nabídka</span>
+          <h2>Oblíbené <span class="hl">produkty</span></h2>
+        </div>
+        <div class="prod-filters" id="prodFilters">
+          <button class="filt active" data-f="all">Všechny</button>
+          <button class="filt" data-f="dogs">Psi</button>
+          <button class="filt" data-f="cats">Kočky</button>
+          <button class="filt" data-f="birds">Ptáci</button>
+          <button class="filt" data-f="farm">Hospodářská</button>
+          <button class="filt" data-f="sale">Výprodej</button>
+        </div>
+        <div class="prod-grid" id="prodGrid"><!-- JS --></div>
+        <div class="sec-cta">
+          <a href="#" class="btn btn-outline btn-lg">
+            Celý sortiment <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section class="promo-band">
+      <div class="container">
+        <div class="promo-inner">
+          <div class="promo-text">
+            <span class="sec-tag" style="color:#FFD54F">Věrnostní program</span>
+            <h2>Sbírejte body<br>za každý nákup</h2>
+            <p>Připojte se k tisícům spokojených zákazníků. Za každou utracenou korunu dostanete body, které proměníte ve slevu.</p>
+            <a href="#" class="btn btn-amber btn-lg">Zjistit více</a>
+          </div>
+          <div class="promo-cards">
+            <div class="promo-card">
+              <span>⭐</span>
+              <div><b>1 200</b><small>věrnostních bodů</small></div>
+            </div>
+            <div class="promo-card promo-card-2">
+              <span>🎁</span>
+              <div><b>120 Kč sleva</b><small>na příští nákup</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRANDS -->
+    <section class="section brands">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Značky, <span class="hl">kterým věříme</span></h2>
+        </div>
+        <div class="brands-track" id="brandsTrack">
+          <div class="brand-item">BRIT</div>
+          <div class="brand-item">HILL'S</div>
+          <div class="brand-item">ROYAL CANIN</div>
+          <div class="brand-item">PURINA</div>
+          <div class="brand-item">VERSELE-LAGA</div>
+          <div class="brand-item">PEDIGREE</div>
+          <div class="brand-item">WHISKAS</div>
+          <div class="brand-item">JOSERA</div>
+          <div class="brand-item">ONTARIO</div>
+          <div class="brand-item">FELIX</div>
+          <!-- duplicate for seamless loop -->
+          <div class="brand-item">BRIT</div>
+          <div class="brand-item">HILL'S</div>
+          <div class="brand-item">ROYAL CANIN</div>
+          <div class="brand-item">PURINA</div>
+          <div class="brand-item">VERSELE-LAGA</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Zákazníci o nás</span>
+          <h2>Co říkají naši <span class="hl">zákazníci</span></h2>
+        </div>
+        <div class="test-grid">
+          <div class="test-card reveal">
+            <div class="test-stars">★★★★★</div>
+            <p>"Nejlepší prodejna krmiv v okolí. Výborný výběr, příznivé ceny a velmi ochotný personál. Chodíme sem s celou rodinou – i naši tři psi jsou spokojení!"</p>
+            <div class="test-author">
+              <div class="test-av">MN</div>
+              <div><b>Marie Nováková</b><small>Zákaznice 5 let</small></div>
+            </div>
+          </div>
+          <div class="test-card reveal">
+            <div class="test-stars">★★★★★</div>
+            <p>"Jako chovatel koní oceňuji hlavně odborné poradenství a velký výběr krmiv pro hospodářská zvířata. Ceny jsou férové a kvalita skvělá."</p>
+            <div class="test-author">
+              <div class="test-av">JK</div>
+              <div><b>Jan Kovář</b><small>Chovatel koní</small></div>
+            </div>
+          </div>
+          <div class="test-card reveal">
+            <div class="test-stars">★★★★★</div>
+            <p>"Rychlé doručení, pečlivé balení a skvělé krmivo pro mého papouška. Vřele doporučuji každému milovníku zvířat v okolí Radlíku!"</p>
+            <div class="test-author">
+              <div class="test-av">LP</div>
+              <div><b>Lucie Procházková</b><small>Zákaznice 2 roky</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="nl-inner">
+          <div class="nl-left">
+            <span class="nl-ico">📬</span>
+            <div>
+              <h2>Zůstaňte informováni</h2>
+              <p>Přihlaste se k odběru a získejte <strong>10% slevu</strong> na první objednávku.</p>
+            </div>
+          </div>
+          <form class="nl-form" id="nlForm">
+            <input type="email" placeholder="Váš e-mail" required>
+            <button type="submit" class="btn btn-amber">
+              Přihlásit se <i class="fas fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE INFO -->
+    <section class="section store-info">
+      <div class="container">
+        <div class="store-grid">
+          <div class="store-details reveal">
+            <span class="sec-tag">Kde nás najdete</span>
+            <h2>Navštivte naši <span class="hl">prodejnu</span></h2>
+            <div class="store-features">
+              <div class="store-feat"><span>📍</span><div><b>Adresa</b><p>Radlík, Okres Benešov<br>252 07 Radlík</p></div></div>
+              <div class="store-feat"><span>🕐</span><div><b>Otevírací doba</b><p>Po–Pá: 7:00–17:00<br>So: 8:00–12:00<br>Ne: Zavřeno</p></div></div>
+              <div class="store-feat"><span>📞</span><div><b>Kontakt</b><p><a href="tel:+420123456789">+420 123 456 789</a><br><a href="mailto:info@krmivaprovaschov.cz">info@krmivaprovaschov.cz</a></p></div></div>
+              <div class="store-feat"><span>♿</span><div><b>Přístupnost</b><p>Bezbariérový vstup<br>Parkování zdarma<br>Donáška ke košíku</p></div></div>
+            </div>
+          </div>
+          <div class="store-map reveal">
+            <div class="map-card">
+              <div class="map-pin-icon">📍</div>
+              <div class="map-info">
+                <b>Krmiva Pro Vaschov</b>
+                <span>Radlík, 252 07</span>
+              </div>
+              <a href="https://maps.google.com/?q=Radlik+Czech+Republic" target="_blank" rel="noopener" class="btn btn-primary">
+                <i class="fas fa-map-marker-alt"></i> Navigovat
+              </a>
+              <div class="map-hours">
+                <div class="map-hour-row"><span>Po–Pá</span><b>7:00–17:00</b></div>
+                <div class="map-hour-row"><span>So</span><b>8:00–12:00</b></div>
+                <div class="map-hour-row closed"><span>Ne</span><b>Zavřeno</b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <span class="logo-paw">🐾</span>
+            <span class="logo-words"><b>Krmiva</b><small>Pro Vaschov</small></span>
+          </a>
+          <p>Váš specializovaný obchod s krmivy a chovatelskými potřebami. Sloužíme chovatelům a milovníkům zvířat od roku 2008.</p>
+          <div class="socials">
+            <a href="#" class="soc" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="soc" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="soc" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Kategorie</h4>
+          <ul>
+            <li><a href="#">Krmiva pro psy</a></li>
+            <li><a href="#">Krmiva pro kočky</a></li>
+            <li><a href="#">Krmiva pro ptáky</a></li>
+            <li><a href="#">Krmiva pro hlodavce</a></li>
+            <li><a href="#">Hospodářská zvířata</a></li>
+            <li><a href="#">Krmiva pro ryby</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Informace</h4>
+          <ul>
+            <li><a href="#">O nás</a></li>
+            <li><a href="#">Doprava a platba</a></li>
+            <li><a href="#">Reklamace</a></li>
+            <li><a href="#">Obchodní podmínky</a></li>
+            <li><a href="#">Ochrana os. údajů</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> Radlík, 252 07</li>
+            <li><i class="fas fa-phone"></i> <a href="tel:+420123456789">+420 123 456 789</a></li>
+            <li><i class="fas fa-envelope"></i> <a href="mailto:info@krmivaprovaschov.cz">info@krmivaprovaschov.cz</a></li>
+          </ul>
+          <div class="pay-icons">
+            <span title="Platební karta">💳</span>
+            <span title="Hotovost">💵</span>
+            <span title="Převod">🏦</span>
+            <span title="Apple Pay">📱</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Krmiva Pro Vaschov — Všechna práva vyhrazena</p>
+        <p>Vytvořeno s ❤️ pro milovníky zvířat</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="btt" id="btt" aria-label="Zpět nahoru"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
